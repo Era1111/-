@@ -1,0 +1,80 @@
+<!doctype html><html lang=kk><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Өнімділік, уақыт, жұмыс көлемі · 4-сынып</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800;900&display=swap');
+*{box-sizing:border-box}body{margin:0;background:#f7f6ff;color:#24213f;font:500 20px/1.58 Nunito,Arial,sans-serif}header,nav,.row,footer,.stats,.tiles{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between}header{background:white;padding:9px 20px;border-bottom:1px solid #edeaf6}button,input,select{font:800 16px Nunito,Arial,sans-serif;color:inherit;background:white;border:1px solid #dfddea;border-radius:13px;padding:12px 16px;cursor:pointer}button:hover,button.on{background:#edeaff;color:#5542ad}button:hover{transform:translateY(-2px)}nav{gap:1px}nav button,.logo{border:0;padding:10px 12px;background:transparent}.logo{font-size:24px;color:#5948bb;font-weight:900;display:flex;align-items:center;gap:11px;padding:0}.logo i{width:46px;height:46px;border-radius:50%;background:#f3f2ff;box-shadow:0 3px 18px #6551ba40;display:grid;place-items:center}.logo i:before{content:'';width:34px;height:24px;background:linear-gradient(#85c4d9,#649bdd);clip-path:polygon(0 10%,36% 40%,50% 0,64% 40%,100% 10%,100% 100%,65% 72%,35% 72%,0 100%)}
+main{width:min(1160px,91%);margin:68px auto}article,section,details{background:white;border-radius:36px;padding:clamp(22px,4.3vw,56px);box-shadow:0 16px 60px #3d287810;margin-bottom:24px}article{min-height:590px;display:grid;grid-template-columns:56% 44%;align-items:center;background:radial-gradient(circle at 83% 22%,#dfd4ff,transparent 35%),radial-gradient(circle at 75% 83%,#ccf5ed,transparent 31%),white;border-radius:44px}small,.tag{display:inline-block;background:#eeecfc;color:#5648ac;font-weight:900;font-size:13px;letter-spacing:.7px;text-transform:uppercase;padding:7px 13px;border-radius:22px}h1,h2,h3{line-height:1.13;letter-spacing:-.035em;margin:22px 0}h1{font-size:clamp(38px,4.65vw,62px)}h2{font-size:clamp(30px,3.3vw,44px)}b,strong{color:#6654c8}article p{max-width:535px;margin:28px 0}.stats span{border:1px solid #e5e2f1;border-radius:15px;padding:10px 15px;font-size:16px}.stats b{font-size:24px}.stats{margin:24px 0}.primary,.primary:hover{color:white;background:#7057d5;box-shadow:0 6px #443594;border:none;padding:16px 22px;font-size:17px;border-radius:15px}.tiles{position:relative;height:390px}.tiles button{position:absolute;width:38%;aspect-ratio:1;border:0;border-radius:20%;box-shadow:0 23px 32px #54439922;font-weight:900;transform:rotate(var(--a));transition:.25s;padding:2px}.tiles button:hover{transform:rotate(0) scale(1.06);z-index:4}.tiles span{display:block;font-size:clamp(32px,4.6vw,60px);margin-bottom:9px}.tiles button:nth-child(1){left:8%;top:5%;background:#dcd6fc;--a:-10deg}.tiles button:nth-child(2){left:54%;top:21%;background:#fbdfce;--a:10deg}.tiles button:nth-child(3){left:17%;top:55%;background:#d0f3ea;--a:-4deg}.tiles button:nth-child(4){left:61%;top:63%;background:#e0eee9;--a:8deg}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.box,.step{padding:20px;border-radius:21px;background:#f3f1ff;margin:12px 0}.box:nth-child(2){background:#fff0e4}.box:nth-child(3),.good{background:#def7ef}.bad{background:#ffede4}.step{animation:rise .4s both}.step b{display:block;font-size:1.25em}footer{margin-top:30px;border-top:1px solid #eeeaf8;padding-top:22px}input{width:130px;font-size:21px;cursor:text}input:focus{outline:3px solid #bbaeff}.groups{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.group{flex:1;min-width:94px;text-align:center;background:#edebff;padding:14px 6px;border-radius:18px;animation:rise .5s both}.group div{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;margin:10px auto;max-width:120px}.star{background:#ffb638;width:30px;height:30px;clip-path:polygon(50% 0,65% 32%,100% 38%,74% 65%,80% 100%,50% 83%,20% 100%,26% 65%,0 38%,35% 32%);animation:rise .45s both}@keyframes rise{from{opacity:0;transform:translateY(14px) scale(.92)}}summary{cursor:pointer;font-weight:800}details{padding:20px 25px;border-radius:18px;margin-bottom:10px}.map{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}.map button{padding:8px 0}.map .on{outline:2px solid #7057d5}.question{font-size:clamp(21px,2vw,28px);font-weight:700;max-width:920px}label{font-weight:700}progress{accent-color:#7057d5;width:100%}section{animation:rise .3s} 
+@media(max-width:900px){article{grid-template-columns:1fr}.tiles{width:min(100%,425px);height:auto;aspect-ratio:1;margin:auto}.tiles button{font-size:14px}main{margin:24px auto}.grid{grid-template-columns:1fr;gap:0}nav{order:3;width:100%;overflow:auto;flex-wrap:nowrap}nav button{white-space:nowrap;font-size:14px}body{font-size:18px}.map{grid-template-columns:repeat(5,1fr)}.stats{gap:5px}.stats span{padding:6px;font-size:14px}.stats b{font-size:18px}header{padding:8px 4%}.logo{font-size:20px}article{border-radius:28px}.primary{padding:14px}.tiles button:nth-child(4){top:63%}.tiles button:nth-child(2){top:24%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<header><button class=logo onclick="go('home')"><i></i>TanymApp</button><nav></nav><small>4-сынып</small></header><main></main>
+<script>
+const $=s=>document.querySelector(s),arr=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),btn=(s,a,c='')=>`<button class="${c}" onclick="${a}">${s}</button>`,next=(s,a)=>btn(s+' →',a,'primary'),foot=(a,b)=>`<footer>${btn('← Артқа',a)}${b}</footer>`
+const names=['Басты бет','Теория','Мысалдар','Сынып жұмысы','Үй жұмысы'],routes=['home','theory','demo','class','hw'],units=['минут','сағат','күн']
+const data=[
+['Айша','жұлдызша','қияды',0],['Принтер','бет','басып шығарады',0],['Бағбан','көшет','отырғызады',1],['Дана','есеп','шығарады',1],['Шебер','орындық','жасайды',2],['Наубайшы','нан','пісіреді',1],['Әли','сөз','жазады',0],['Тігінші','көйлек','тігеді',2],['Жұмысшы','қорап','жинайды',1],['Марат','алма','тереді',0],['Зауыт','велосипед','шығарады',2],['Аружан','сурет','салады',2],['Құрылғы','бөтелке','толтырады',0],['Оқушы','бет','оқиды',1],['Аспаз','бәліш','пісіреді',1]]
+function task(j,p,t,k,r=2){
+let [who,u,v,h]=data[j],w=units[h],a=p*t,s=p+r,total=s*t,one=who+' 1 '+w+'та '+p+' '+u+' '+v+'. ',all=who+' '+t+' '+w+'та '+a+' '+u+' '+v+'. ',pair='Бірінші принтер минутына '+p+' бет, ал екіншісі минутына '+r+' бет басып шығарады. ',rate=u+'/'+w,base=['Барлық жұмыс көлемін табамыз. Әр '+w+' сайын бірдей сан қосылады. Сондықтан көбейтеміз.',p+' × '+t+' = '+a+' '+u],find=['Бір '+w+'та қанша жұмыс атқарылғанын білу үшін барлық жұмысты уақытқа бөлеміз.',a+' ÷ '+t+' = '+p+' '+rate],both=['Бір минутта екі принтер басып шығаратын беттерді қосамыз.',p+' + '+r+' = '+s+' бет/минут']
+let [q,n,m,...steps]=[
+[one+t+' '+w+'та неше '+u+' '+v+'?',a,u,base],
+[all+'1 '+w+'та неше '+u+' '+v+'?',p,rate,find],
+[one+a+' '+u+' үшін неше '+w+' керек?',t,w,['Барлық жұмысты бір '+w+'та орындалатын жұмысқа бөлеміз. Сонда қанша '+w+' керегін білеміз.',a+' ÷ '+p+' = '+t+' '+w]],
+[all+'Осы қарқынмен '+(t+r)+' '+w+'та неше '+u+' '+v+'?',p*(t+r),u,find,['Енді бір '+w+'тағы жұмысты жаңа уақытқа көбейтеміз.',p+' × '+(t+r)+' = '+p*(t+r)+' '+u]],
+[pair+'Екеуі бірге '+t+' минутта неше бет басып шығарады?',total,'бет',both,['Әр минутта осынша бет дайын болады. Минут санына көбейтеміз.',s+' × '+t+' = '+total+' бет']],
+[pair+'Екеуі бірге '+total+' бетті неше минутта басып шығарады?',t,'минут',both,['Барлық бет санын екі принтердің бір минутта басып шығаратын бет санына бөлеміз.',total+' ÷ '+s+' = '+t+' минут']],
+[one+'Барлығы '+(a+p*r)+' '+u+' керек. '+t+' '+w+'тан кейін тағы неше '+u+' қажет?',p*r,u,base,['Қажетті саннан дайын болғанын азайтамыз.',(a+p*r)+' − '+a+' = '+p*r+' '+u]],
+[one+'1 сағатта неше '+u+' '+v+'?',p*60,u,['Уақытты минутпен жазамыз.','1 сағат = 60 минут'],['Бір минуттағы жұмысты 60-қа көбейтеміз.',p+' × 60 = '+p*60+' '+u]]
+][k];const fix=s=>s.replaceAll('күнтағы','күндегі').replaceAll('күнтан','күннен').replaceAll('күнта','күнде');return {q:fix(q),n,m,steps:steps.map(row=>row.map(fix)),k,p,t,a,u,w}}
+const demos=[0,1,2].map(k=>task(0,4,3,k)).concat(task(1,6,4,4,3))
+function build(home){
+let count=home?50:24
+return Array.from({length:count},(_,i)=>{
+let k=home?(i<30?Math.floor(i/10):i<39?i%3:[3,6,4,5,7,3,4,6,5,7,3][i-39]):i<8?i%3:i<16?[2,1,0,3,6,1,2,7][i-8]:[3,4,6,5,7,3,6,5][i-16]
+let j=(i*7+(home?2:0))%15
+if(k==7)j=home?(i==43?6:12):i==15?1:9
+if(k==6)j=home?(i==40?8:2):i==12?0:8
+let p=home?3+(i*11%23):i<8?2+i:11+i%13,t=2+(i*3+(home?1:0))%7
+if([4,7,11].includes(j))p=p%5+2
+if(home&&i==39)t=2; if(j==3)p=p%8+3
+return task(j,p,t,k,3+i%6)
+})}
+const cls=build(false),hw=build(true)
+let saved={};try{saved=JSON.parse(localStorage.math4511||'{}')}catch{}
+function save(){try{localStorage.math4511=JSON.stringify(saved)}catch{}}
+let mode='home',i=0,step=0,stars=3,mins=1
+function go(m,x=0,z=0){mode=m;i=x;step=z;render();window.scrollTo(0,0)}
+function home(){return `<article><div><small>TanymApp · 4-сынып · Математика</small><h1>Өнімділік, уақыт,<br><b>жұмыс көлемі</b></h1><p>Айша әр минутта 4 жұлдызша қияды. 3 минутта қанша жұлдызша дайын болады? Бірге санап, есептеудің оңай жолын табайық.</p><div class=stats><span><b>60</b> минут</span><span><b>24</b> сынып есебі</span><span><b>50</b> үй есебі</span></div>${next('Сабақты бастау',"go('theory')")}</div><div class=tiles>${arr(4,x=>btn('<span>0'+(x+1)+'</span>'+names[x+1],"go('"+routes[x+1]+"')"))}</div></article>`}
+function groups(n,p,hide=false){return '<div class=groups>'+arr(n,x=>`<div class=group style="animation-delay:${x*.14}s">${x+1}-минут<div>${hide?'?':arr(p,y=>'<i class=star style="animation-delay:'+(x*.14+y*.06)+'s"></i>')}</div></div>`)+'</div>'}
+function theory(){return `<section><small>01 · Теория · 8 минут</small><h2>Бір минутта нешеу?</h2>Айша қағаздан жұлдызша қияды. Ол әр минутта бірдей мөлшерде жұмыс істейді.<div class=grid><div class=box><b>Өнімділік</b><br>Бір минутта, бір сағатта немесе бір күнде қанша жұмыс бітеді?</div><div class=box><b>Уақыт</b><br>Жұмыс қанша уақытқа созылды?</div><div class=box><b>Жұмыс көлемі</b><br>Барлығы қанша жұмыс орындалды?</div></div><h3>Өзің байқап көр</h3><div class=row>Минутына ${btn('−','change(-1)')}<b>${stars} жұлдызша</b>${btn('+','change(1)')}</div>${groups(mins,stars)}<div class=step>Әр топта ${stars} жұлдызша бар. Топ саны — ${mins}.<b>${Array(mins).fill(stars).join(' + ')} = ${stars} × ${mins} = ${stars*mins}</b></div><div class=row>${btn('↺ Басынан','mins=1;render()')}${mins<5?btn('+ 1 минут','mins++;render()','on'):'5 минут өтті'}</div>${foot("go('home')",next('Үш ереже',"go('theory',1)"))}</section>`}
+function change(d){stars=Math.min(6,Math.max(1,stars+d));render()}
+function rules(){return `<section><small>Есте сақта</small><h2>Нені табу керек?</h2>${[['Барлығы қанша?','Өнімділік × уақыт = жұмыс көлемі','Бірдей топтарды қосамыз. Көбейту — қосудың қысқа жолы.'],['Бір минутта қанша?','Жұмыс көлемі ÷ уақыт = өнімділік','Барлығын минут санына қарай тең бөлеміз.'],['Неше минут керек?','Жұмыс көлемі ÷ өнімділік = уақыт','Бір топта қанша зат барын білеміз. Топ санын табамыз.']].map(a=>'<div class=box>'+a[0]+'<h3>'+a[1]+'</h3>'+a[2]+'</div>').join('')}<b>Уақыт бірлігін тексер.</b> Өнімділік минутпен берілсе, уақытты да минутпен ал. 1 сағатта 60 минут бар.${foot("go('theory')",next('Мысалдарға өту',"go('demo')"))}</section>`}
+const solution=(a,z=99)=>a.steps.slice(0,z).map(([why,eq],x)=>`<div class=step>${x+1}-қадам. ${why}<b>${eq}</b></div>`).join('')+(z>=a.steps.length?'<h3>Жауабы — '+a.n+' '+a.m+'.</h3>':'')
+const ok=(a,key)=>Number(saved[key])===a.n
+function field(a,key){return `<label class=row>Жауабың <input aria-label="Жауабың" inputmode=numeric maxlength=7 placeholder="?" value="${saved[key]||''}" oninput="record(this,'${key}')"> ${a.m}</label>`}
+function record(el,key){saved[key]=el.value=el.value.replace(/[^0-9]/g,'');save();if(mode=='hw')$('#counter').textContent=filled()}
+function lesson(){
+let d=mode=='demo',list=d?demos:cls,a=list[i],key=mode+i,level=Math.floor(i/8),last=i==list.length-1,forward=last?(d?'class':'hw'):mode
+let top=d?'02 · Мысалдар · 12 минут':'03 · Сынып жұмысы · 40 минут'
+let tabs=d?arr(4,x=>btn((x+1)+'-мысал',"go('demo',"+x+")",x==i?'on':'')):arr(3,x=>btn((x+1)+'-деңгей · '+[10,14,16][x]+' минут',"go('class',"+x*8+")",level==x?'on':''))
+let intro='',limit=a.steps.length+(d?1:0)
+if(d&&step){
+intro=i==3?'<div class=box>Бір минутта<br>① ▰ ▰ ▰ ▰ ▰ ▰ &nbsp; 6 бет<br>② ▰ ▰ ▰ &nbsp; 3 бет</div>':groups(3,4,i==1&&step==1)
+intro+=['Әр минутқа бір топтан қойдық. 4 + 4 + 4 деп санайық.','12 жұлдызшаны 3 топқа тең бөлейік.','12 жұлдызшаны төрт-төрттен топтайық. Әр топқа бір минут кетеді.','Екі принтер бір уақытта жұмыс істейді. Алдымен бір минуттағы беттерді бірге санайық.'][i]}
+let back=step?`go('${mode}',${i},${step-1})`:i?`go('${mode}',${i-1})`:d?"go('theory',1)":"go('demo',3)"
+let advance=step<limit?next(step?'Келесі қадам':'Шешу жолы',`go('${mode}',${i},${step+1})`):next(last?names[routes.indexOf(forward)]:d?'Келесі мысал':'Келесі есеп',`go('${forward}',${last?0:i+1})`)
+return `<section><small>${top}</small><h2>${d?['Жұмыс көлемін табайық','Өнімділікті табайық','Уақытты табайық','Бірге жұмыс істейік'][i]:['Жеңіл','Орташа','Күрделі'][level]+' · '+(i+1)+'-есеп'}</h2><div class=row>${tabs}</div><p class=question>${a.q}</p>${!step?field(a,key):((saved[key]?'<div class="box '+(ok(a,key)?'good':'bad')+'">'+(ok(a,key)?'Дұрыс!':'Қайта қарап көр.')+' Сенің жауабың — '+saved[key]+' '+a.m+'</div>':'')+intro+solution(a,step-(d?1:0)))}${foot(back,advance)}</section>`}
+function filled(){return hw.filter((a,x)=>saved['h'+x]).length}
+function homework(){
+let start=i*5
+return `<section><small>04 · Үй жұмысы</small><h2>Өзің орында</h2><p>Жауапқа тек сан жаз. Барлық шешім соңында ашылады.</p><div class=map>${arr(10,x=>btn((x*5+1)+'–'+(x*5+5),"go('hw',"+x+")",(i==x?'on ':'')+(hw.slice(x*5,x*5+5).every((a,y)=>saved['h'+(x*5+y)])?'good':'')))}</div><p>Жауап берілгені — <b id=counter>${filled()}</b> / 50</p>${hw.slice(start,start+5).map((a,y)=>`<div class=box><b>${start+y+1}-есеп</b><p>${a.q}</p>${field(a,'h'+(start+y))}</div>`).join('')}${foot(i?"go('hw',"+(i-1)+")":"go('class',23)",i<9?next('Келесі 5 есеп',"go('hw',"+(i+1)+")"):next('Жұмысты аяқтау','finish()'))}</section>`}
+function finish(){if(filled()==50||confirm((50-filled())+' жауап бос қалды. Нәтижені көргің келе ме?'))go('result')}
+function result(){
+let score=hw.filter((a,x)=>ok(a,'h'+x)).length
+return `<section><small>Үй жұмысы · Нәтиже</small><h2>${score} / 50 дұрыс · ${score*2}%</h2><progress max=50 value=${score}></progress><p>Қате — ${filled()-score} · Бос — ${50-filled()}</p>${['Жұмыс көлемі','Өнімділік','Уақыт','Аралас есептер'].map((s,x)=>'<div>'+s+' — <b>'+hw.slice(x*10,x==3?50:x*10+10).filter((a,y)=>ok(a,'h'+(x*10+y))).length+' / '+(x==3?20:10)+'</b></div>').join('')}<footer>${btn('Жауаптарды түзету',"go('hw',0)")}${btn('Қайта бастау','resetHW()')}</footer></section><h2>Жауаптар мен шешімдер</h2>${hw.map((a,x)=>`<details><summary>${ok(a,'h'+x)?'✅':saved['h'+x]?'❌':'○'} ${x+1}-есеп · ${a.n} ${a.m}</summary><p>${a.q}</p>Сенің жауабың — ${saved['h'+x]||'бос'}${solution(a)}${btn('Есепке оралу',"go('hw',"+Math.floor(x/5)+")")}</details>`).join('')}`}
+function resetHW(){if(confirm('Үй жұмысының барлық жауабын өшіріп, қайта бастайсың ба?')){hw.forEach((_,x)=>delete saved['h'+x]);save();go('hw')}}
+function render(){
+$('nav').innerHTML=names.map((s,x)=>btn(s,"go('"+routes[x]+"')",routes[x]==(mode=='result'?'hw':mode)?'on':'')).join('')
+$('main').innerHTML=({home,theory:i?rules:theory,demo:lesson,class:lesson,hw:homework,result}[mode])()
+}
+render()
+</script></html>
